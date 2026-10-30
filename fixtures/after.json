@@ -1,0 +1,13 @@
+[
+  {
+    "code": "F401",
+    "filename": "c.py",
+    "location": {"column": 1, "row": 3}
+  },
+  {
+    "code": "F401",
+    "filename": "a.py",
+    "location": {"column": 1, "row": 1},
+    "url": "https://example.invalid/not-emitted"
+  }
+]
